@@ -1,10 +1,162 @@
 ## Publication
+### 2027
+#### [ADAPT: Adaptive Discrepancy Alignment for Pretraining-Free Test-Time Low-Dose CT Restoration]()
+* Jaehyun Cho, Hyensoo Jang, **YoungJoon Yoo**
+* The 41st Annual AAAI Conference on Artificial Intelligence (AAAI) 2027
+* Code
+
+### 2026
+#### [Structured Task Reformulation for Code Generation in Large Language Models]()
+* Geonhui Jang, Dongyoon Han, **YoungJoon Yoo**
+* Information Sciences, 2026
+* Code
+
+#### [TED: Text-Axis Evidence Decomposition for Prompted Anomaly Localization](https://arxiv.org/abs/2609.39033)
+* JinYoung Kim, Geonho Kim, GiJeong Park, Geonu Lee, **YoungJoon Yoo** (Corresponding author)
+* Advances in Neural Information Processing Systems (NeurIPS) 2026
+* Code
+
+#### [Codebook-Guided Cross-Modal Knowledge Distillation for Structurally Heterogeneous Features](https://arxiv.org/abs/2609.37243)
+* Dae Ung Jo, Jongin Lim, **YoungJoon Yoo**, Daeho Um
+* Advances in Neural Information Processing Systems (NeurIPS) 2026
+* Code
+
+#### [ArcVQ-VAE: A Spherical Vector Quantization Framework with ArcCosine Additive Margin](https://arxiv.org/abs/2605.13517)
+* Jaeyung Kim, **YoungJoon Yoo**
+* International Conference on Machine Learning (ICML) 2026
+* [Code](https://github.com/goals4292/ArcVQ-VAE)
+
+#### [NGPS: Structure-Preserving Self-Supervised Denoising via Neighbor-Guided Patch Sampling](https://arxiv.org/abs/2606.23200)
+* Jaehyun Cho, **YoungJoon Yoo** (Corresponding author)
+* European Conference on Computer Vision (ECCV) 2026
+* [Code](https://github.com/cv-cho/NGPS)
+
+#### [StoryCoder: Narrative Reformulation for Structured Reasoning in LLM Code Generation](https://arxiv.org/abs/2604.14631)
+* Geonhui Jang, Dongyoon Han, **YoungJoon Yoo**
+* Annual Meeting of the Association for Computational Linguistics (ACL) 2026
+* Code
+
+#### [GuidNoise: Single-Pair Guided Diffusion for Generalized Noise Synthesis]()
+* Changjin Kim, HyeokJun Lee, **YoungJoon Yoo**
+* The 40th Annual AAAI Conference on Artificial Intelligence (AAAI) 2026
+* [Code](https://github.com/chjinny/GuidNoise)
+
+#### [Mitigating New-Tail Collapse in Long-Tailed Class-Incremental Learning with CLIP]()
+* HyeokJun Lee, Sungmin Cha, **YoungJoon Yoo**
+* Findings of the Association for Computational Linguistics: EMNLP 2026
+* Code
+
+#### [SAGE: Sink-Aware Guided Emphasis for Visual Grounding in Vision-Language Decoders](https://arxiv.org/abs/2610.11469)
+* Jeonghyo Song, **YoungJoon Yoo**
+* Findings of the Association for Computational Linguistics: EMNLP 2026
+* Code
+
+#### [Pose Estimation of Transparent Objects via Depth Completion and Confidence-Guided Registration]()
+* J. Park, Y. Jang, C. Kim, **YoungJoon Yoo**, S. Choi
+* IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS) 2026
+* Code
+
+#### [Continual-MEGA: A Large-scale Benchmark for Generalizable Continual Anomaly Detection](https://arxiv.org/abs/2506.00956)
+* Geonu Lee, Yujeong Oh, Geonhui Jang, Soyoung Lee, Jeonghyo Song, Sungmin Cha, **YoungJoon Yoo**
+* Neurocomputing, Vol. 700, 2026
+* Code
+
+#### [Domain-generalizable Face Anti-Spoofing with Patch-based Multi-tasking and Artifact Pattern Conversion](https://arxiv.org/abs/2604.09018)
+* Seungjin Jung, Yonghyun Jeong, Minha Kim, Jimin Min, **YoungJoon Yoo**, Jongwon Choi
+* Pattern Recognition, Vol. 179, 2026
+* Code
+
+#### [JPEG-aware Steganalysis: Explicit Frequency Modeling with Dequantized DCT for Real-world JPEG Images]()
+* Dongsu Kim, Jincheol An, **YoungJoon Yoo**, T. W. Oh, Haneol Jang
+* Scientific Reports, 2026
+* Code
+
+#### [Revealing Corruption-Induced Pairwise Ranking Changes in CLIP-Based Anomaly Detection Beyond AUROC]()
+* H. Tae, **YoungJoon Yoo**
+* IEEE Access, 2026
+* Code
+
+#### [ELC-QSAM2: Explicit Loss-Controlled Quantization for SAM2]()
+* Jaein Lee, **YoungJoon Yoo**
+* IEEE Access, Vol. 14, 2026
+* Code
+
+#### [PENet+: A Lightweight Residual Transformer Framework for Efficient Image Steganalysis](https://arxiv.org/abs/2606.10939)
+* Jincheol An, Dongsu Kim, Haneol Jang, **YoungJoon Yoo**
+* IEEE Access, Vol. 14, 2026
+* Code
+
+#### [Single-Diffusion Representations for Out-of-Distribution Detection]()
+* Junhak Bae, HyeokJun Lee, **YoungJoon Yoo**
+* IEEE Access, Vol. 14, 2026
+* Code
+
+#### [Accelerating Diffusion-Based Denoising Model With Optimized Time Steps]()
+* Jaehyun Cho, **YoungJoon Yoo**
+* IEEE Access, Vol. 14, 2026
+* Code
+
 ### 2025
+#### [Domain-Generalized Object Anti-Spoofing: Bridging Gaps and Patch Selection for Robust Detection Across Domains]()
+* Geonu Lee, Yonghyun Jeong, Haneol Jang, **YoungJoon Yoo**
+* IEEE/CVF Winter Conference on Applications of Computer Vision (WACV) 2025
+* Code
+
+#### [Lost in Translation: A Position Paper on Probing Cultural Bias in Vision-Language Models via Hanbok VQA]()
+* HyeokJun Lee, Jeonghyo Song, Geonhui Jang, **YoungJoon Yoo**
+* ICCV Workshops 2025 (Workshop on Cultural Continuity of Artists)
+* Code
+
+#### [K-StyleLoRA: Information-Guided Image Generation via Selective Feature Learning]()
+* Soyoung Lee, HyeongSeo Cho, Myungjoo Kang, **YoungJoon Yoo**
+* ICCV Workshops 2025 (Workshop on Cultural Continuity of Artists)
+* Code
+
+#### [WCCA-AK: A Multimodal Dataset of André Kim's Fashion Legacy for AI-Driven Cultural Heritage Research]()
+* SeongYeon Oh, Soyoung Lee, Hyeon Seong Jeong, Sangwoo Jo, JinYoung Kim, Yeonseo Choi, **YoungJoon Yoo**, Taehoon Kim
+* ICCV Workshops 2025 (Workshop on Cultural Continuity of Artists)
+* Code
+
+#### [CoT-Segmenter: Enhancing OOD Detection in Dense Road Scenes via Chain-of-Thought Reasoning](https://arxiv.org/abs/2507.03984)
+* Jeonghyo Song, Kimin Yun, DaeUng Jo, Jinyoung Kim, **YoungJoon Yoo**
+* IEEE International Conference on Advanced Visual and Signal-Based Systems (AVSS) 2025
+* Code
+
+#### [Distributional Uncertainty for Out-of-Distribution Detection](https://arxiv.org/abs/2507.18106)
+* JinYoung Kim, DaeUng Jo, Kimin Yun, Jeonghyo Song, **YoungJoon Yoo**
+* IEEE International Conference on Advanced Visual and Signal-Based Systems (AVSS) 2025
+* Code
+
+#### [Multi-Agent Visual Reasoning for Out-of-Distribution Detection in Complex Road Environments]()
+* Jeonghyo Song, Kimin Yun, Dae Ung Jo, Jinyoung Kim, **YoungJoon Yoo**
+* IEEE Access, Vol. 13, 2025
+* Code
+
+#### [Token-Wise Asymmetric Contrastive Learning in Countering Unknown Attacks for Face Anti-Spoofing]()
+* Jimin Min, Yunho Jeon, Yonghyun Jeong, **YoungJoon Yoo**, Haneol Jang
+* IEEE Access, Vol. 13, 2025
+* Code
+
 #### [FastADnet: Fast Anomaly Detection via Core-feature Centered Cluster Reconstruction Network]()
 * Daeyeob Na, **YoungJoon Yoo** (Corresponding Author)
 * IEEE Access
 * Code
 ### 2024
+#### [Compose and Conquer: Diffusion-Based 3D Depth Aware Composable Image Synthesis](https://arxiv.org/abs/2401.09048)
+* Jonghyun Lee, Hansam Cho, **YoungJoon Yoo**, Seoung Bum Kim, Yonghyun Jeong
+* The Twelfth International Conference on Learning Representations (ICLR) 2024
+* Code
+
+#### [Advancing Cross-Domain Generalizability in Face Anti-Spoofing: Insights, Design, and Metrics](https://arxiv.org/abs/2406.12258)
+* Hyojin Kim, Jiyoon Lee, Yonghyun Jeong, Haneol Jang, **YoungJoon Yoo**
+* IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW) 2024
+* Code
+
+#### [Educational Research Trends of the Use of Gaze Learning Data Through Topic Modeling and Scientometric Analysis]()
+* Jungmin Lee, Huigon Shin, **YoungJoon Yoo**, Jongwon Choi, Mi Song Kim
+* AI4Research/DemocrAI Workshop at IJCAI 2024
+* Code
+
 #### [Topic-VQ-VAE: Leveraging Latent Codebooks for Flexible Topic-Guided Document Generation]()
 * **YoungJoon Yoo**, Jongwon Choi 
 * The 38th Annual AAAI Conference on Artificial Intelligence 2024
@@ -77,6 +229,10 @@
 * [Code](https://github.com/clovaai/rexnet)
 
 ### 2020
+#### [SINet: Extreme Lightweight Portrait Segmentation Networks with Spatial Squeeze Modules and Information Blocking Decoder](https://arxiv.org/abs/1911.09099)
+* Hyojin Park, Lars Lowe Sjösund, **YoungJoon Yoo**, Nicolas Monet, Jihwan Bang, Nojun Kwak
+* IEEE Winter Conference on Applications of Computer Vision (WACV) 2020
+
 #### [Efficient Active Learning for Automatic Speech Recognition via Augmented Consistency Regularization](https://arxiv.org/pdf/2006.11021.pdf)
 * Jihwan Bang, Heesu Kim, **YoungJoon Yoo**, Jung-Woo Ha
 * arXiv preprint
@@ -89,6 +245,10 @@
 * [Code](https://github.com/clovaai/StatAssist-GradBoost)
 
 ### 2019
+#### [Unpaired Sketch-to-Line Translation via Synthesis of Sketches]()
+* Gayoung Lee, Dohyun Kim, **YoungJoon Yoo**, Dongyoon Han, Jung-Woo Ha, Jaehyuk Chang
+* SIGGRAPH Asia 2019 Technical Briefs
+
 #### [Neural Approximation of an Auto-Regressive Process through Confidence Guided Sampling](https://arxiv.org/abs/1910.06705)
 * **YoungJoon Yoo**, Sanghyuk Chun, Sangdoo Yun, Jung-Woo Ha, Jaejun Yoo*
 * arXiv preprint
@@ -113,6 +273,10 @@
 * arXiv preprint
 
 ### 2018
+#### [Action-Driven Visual Object Tracking With Deep Reinforcement Learning]()
+* Sangdoo Yun, Jongwon Choi, **YoungJoon Yoo**, Kimin Yun, Jin Young Choi
+* IEEE Transactions on Neural Networks and Learning Systems (TNNLS), 29(6), 2018
+
 #### [Pose Transforming Network: Learning to Disentangle Human Posture in Variational Auto-encoded Latent Space](https://www.sciencedirect.com/science/article/abs/pii/S0167865518302678)
 * Jongin Lim, **YoungJoon Yoo**, Byeongho Heo, Jin Young Choi* 
 * Pattern Recognition Letters  (PRL), Sep. 2018.
@@ -157,6 +321,30 @@
 * IEEE Conference on Computer Vision and Pattern Recognition (CVPR) 2016
 
 ### ~2015
+#### [Graph Pyramids for Protein Function Prediction]()
+* Tushar Sandhan, **YoungJoon Yoo**, Jin Young Choi, Sun Kim
+* BMC Medical Genomics, 8(Suppl 2), 2015
+
+#### [Traffic Pattern Analysis and Anomaly Detection via Probabilistic Inference Model]()
+* Hawook Jeong, **YoungJoon Yoo**, Kwang Moo Yi, Jin Young Choi
+* Theory and Applications of Smart Cameras (book chapter), Springer, 2015
+
 #### [Two-stage Online Inference model for Traffic Pattern Analysis and Anomaly Detection](https://link.springer.com/article/10.1007/s00138-014-0629-y)
 * Hawook Jeong, **YoungJoon Yoo**, Kwang Moo Yi, Jin Young Choi*
 * IEEE Machine Vision and Applications, August 2014, Volume 25, Issue 6, pp 1501-1517, 2014
+
+#### [Transfer Learning of Motion Patterns in Traffic Scene via Convex Optimization]()
+* **YoungJoon Yoo**, Hawook Jeong, Soo Wan Kim, Jin Young Choi
+* International Conference on Pattern Recognition (ICPR) 2014
+
+#### [Visual Surveillance Briefing System: Event-based Video Retrieval and Summarization]()
+* Sangdoo Yun, Kimin Yun, Soo Wan Kim, **YoungJoon Yoo**, Jiyeoup Jeong
+* IEEE International Conference on Advanced Video and Signal-Based Surveillance (AVSS) 2014
+
+#### [Multi-task Learning with Over-sampled Time-series Representation of a Trajectory for Traffic Motion Pattern Recognition]()
+* Tushar Sandhan, **YoungJoon Yoo**, Hanjoo Yoo, Sangdoo Yun, Moonsub Byeon
+* IEEE International Conference on Advanced Video and Signal-Based Surveillance (AVSS) 2014
+
+#### [Towards Simultaneous Clustering and Motif-modeling for a Large Number of Protein Family]()
+* **YoungJoon Yoo**, Tushar Sandhan, Jin Young Choi, Sun Kim
+* IEEE International Conference on Bioinformatics and Biomedicine (BIBM) 2013
