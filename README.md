@@ -5,6 +5,11 @@
 * The 41st Annual AAAI Conference on Artificial Intelligence (AAAI) 2027
 * Code
 
+#### [Measured Intervention Value Depends on the Evaluation Setting: Attribution in Discriminative VLM Hallucination Benchmarks]()
+* MinSeong Kang, **YoungJoon Yoo**
+* The 41st Annual AAAI Conference on Artificial Intelligence (AAAI) 2027
+* Code
+
 ### 2026
 #### [Structured Task Reformulation for Code Generation in Large Language Models]()
 * Geonhui Jang, Dongyoon Han, **YoungJoon Yoo**
