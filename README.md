@@ -1,58 +1,58 @@
 ## Publication
 ### 2027
 #### [ADAPT: Adaptive Discrepancy Alignment for Pretraining-Free Test-Time Low-Dose CT Restoration]()
-* Jaehyun Cho, Hyensoo Jang, **YoungJoon Yoo**
+* Jaehyun Cho, Hyensoo Jang, **YoungJoon Yoo**\*
 * The 41st Annual AAAI Conference on Artificial Intelligence (AAAI) 2027
 * Code
 
 #### [Measured Intervention Value Depends on the Evaluation Setting: Attribution in Discriminative VLM Hallucination Benchmarks]()
-* MinSeong Kang, **YoungJoon Yoo**
+* MinSeong Kang, **YoungJoon Yoo**\*
 * The 41st Annual AAAI Conference on Artificial Intelligence (AAAI) 2027
 * Code
 
 ### 2026
 #### [Structured Task Reformulation for Code Generation in Large Language Models]()
-* Geonhui Jang, Dongyoon Han, **YoungJoon Yoo**
+* Geonhui Jang, Dongyoon Han, **YoungJoon Yoo**\*
 * Information Sciences, 2026
 * Code
 
 #### [TED: Text-Axis Evidence Decomposition for Prompted Anomaly Localization](https://arxiv.org/abs/2609.39033)
-* JinYoung Kim, Geonho Kim, GiJeong Park, Geonu Lee, **YoungJoon Yoo** (Corresponding author)
+* JinYoung Kim, Geonho Kim, GiJeong Park, Geonu Lee, **YoungJoon Yoo**\*
 * Advances in Neural Information Processing Systems (NeurIPS) 2026
 * Code
 
 #### [Codebook-Guided Cross-Modal Knowledge Distillation for Structurally Heterogeneous Features](https://arxiv.org/abs/2609.37243)
-* Dae Ung Jo, Jongin Lim, **YoungJoon Yoo**, Daeho Um
+* Dae Ung Jo, Jongin Lim, **YoungJoon Yoo**\*, Daeho Um\*
 * Advances in Neural Information Processing Systems (NeurIPS) 2026
 * Code
 
 #### [ArcVQ-VAE: A Spherical Vector Quantization Framework with ArcCosine Additive Margin](https://arxiv.org/abs/2605.13517)
-* Jaeyung Kim, **YoungJoon Yoo**
+* Jaeyung Kim, **YoungJoon Yoo**\*
 * International Conference on Machine Learning (ICML) 2026
 * [Code](https://github.com/goals4292/ArcVQ-VAE)
 
 #### [NGPS: Structure-Preserving Self-Supervised Denoising via Neighbor-Guided Patch Sampling](https://arxiv.org/abs/2606.23200)
-* Jaehyun Cho, **YoungJoon Yoo** (Corresponding author)
+* Jaehyun Cho, **YoungJoon Yoo**\*
 * European Conference on Computer Vision (ECCV) 2026
 * [Code](https://github.com/cv-cho/NGPS)
 
 #### [StoryCoder: Narrative Reformulation for Structured Reasoning in LLM Code Generation](https://arxiv.org/abs/2604.14631)
-* Geonhui Jang, Dongyoon Han, **YoungJoon Yoo**
+* Geonhui Jang, Dongyoon Han, **YoungJoon Yoo**\*
 * Annual Meeting of the Association for Computational Linguistics (ACL) 2026
 * Code
 
 #### [GuidNoise: Single-Pair Guided Diffusion for Generalized Noise Synthesis]()
-* Changjin Kim, HyeokJun Lee, **YoungJoon Yoo**
+* Changjin Kim, HyeokJun Lee, **YoungJoon Yoo**\*
 * The 40th Annual AAAI Conference on Artificial Intelligence (AAAI) 2026
 * [Code](https://github.com/chjinny/GuidNoise)
 
 #### [Mitigating New-Tail Collapse in Long-Tailed Class-Incremental Learning with CLIP]()
-* HyeokJun Lee, Sungmin Cha, **YoungJoon Yoo**
+* HyeokJun Lee, Sungmin Cha, **YoungJoon Yoo**\*
 * Findings of the Association for Computational Linguistics: EMNLP 2026
 * Code
 
 #### [SAGE: Sink-Aware Guided Emphasis for Visual Grounding in Vision-Language Decoders](https://arxiv.org/abs/2610.11469)
-* Jeonghyo Song, **YoungJoon Yoo**
+* Jeonghyo Song, **YoungJoon Yoo**\*
 * Findings of the Association for Computational Linguistics: EMNLP 2026
 * Code
 
@@ -62,7 +62,7 @@
 * Code
 
 #### [Continual-MEGA: A Large-scale Benchmark for Generalizable Continual Anomaly Detection](https://arxiv.org/abs/2506.00956)
-* Geonu Lee, Yujeong Oh, Geonhui Jang, Soyoung Lee, Jeonghyo Song, Sungmin Cha, **YoungJoon Yoo**
+* Geonu Lee, Yujeong Oh, Geonhui Jang, Soyoung Lee, Jeonghyo Song, Sungmin Cha, **YoungJoon Yoo**\*
 * Neurocomputing, Vol. 700, 2026
 * Code
 
@@ -77,43 +77,43 @@
 * Code
 
 #### [Revealing Corruption-Induced Pairwise Ranking Changes in CLIP-Based Anomaly Detection Beyond AUROC]()
-* H. Tae, **YoungJoon Yoo**
+* H. Tae, **YoungJoon Yoo**\*
 * IEEE Access, 2026
 * Code
 
 #### [ELC-QSAM2: Explicit Loss-Controlled Quantization for SAM2]()
-* Jaein Lee, **YoungJoon Yoo**
+* Jaein Lee, **YoungJoon Yoo**\*
 * IEEE Access, Vol. 14, 2026
 * Code
 
 #### [PENet+: A Lightweight Residual Transformer Framework for Efficient Image Steganalysis](https://arxiv.org/abs/2606.10939)
-* Jincheol An, Dongsu Kim, Haneol Jang, **YoungJoon Yoo**
+* Jincheol An, Dongsu Kim, Haneol Jang, **YoungJoon Yoo**\*
 * IEEE Access, Vol. 14, 2026
 * Code
 
 #### [Single-Diffusion Representations for Out-of-Distribution Detection]()
-* Junhak Bae, HyeokJun Lee, **YoungJoon Yoo**
+* Junhak Bae, HyeokJun Lee, **YoungJoon Yoo**\*
 * IEEE Access, Vol. 14, 2026
 * Code
 
 #### [Accelerating Diffusion-Based Denoising Model With Optimized Time Steps]()
-* Jaehyun Cho, **YoungJoon Yoo**
+* Jaehyun Cho, **YoungJoon Yoo**\*
 * IEEE Access, Vol. 14, 2026
 * Code
 
 ### 2025
 #### [Domain-Generalized Object Anti-Spoofing: Bridging Gaps and Patch Selection for Robust Detection Across Domains]()
-* Geonu Lee, Yonghyun Jeong, Haneol Jang, **YoungJoon Yoo**
+* Geonu Lee, Yonghyun Jeong, Haneol Jang, **YoungJoon Yoo**\*
 * IEEE/CVF Winter Conference on Applications of Computer Vision (WACV) 2025
 * Code
 
 #### [Lost in Translation: A Position Paper on Probing Cultural Bias in Vision-Language Models via Hanbok VQA]()
-* HyeokJun Lee, Jeonghyo Song, Geonhui Jang, **YoungJoon Yoo**
+* HyeokJun Lee, Jeonghyo Song, Geonhui Jang, **YoungJoon Yoo**\*
 * ICCV Workshops 2025 (Workshop on Cultural Continuity of Artists)
 * Code
 
 #### [K-StyleLoRA: Information-Guided Image Generation via Selective Feature Learning]()
-* Soyoung Lee, HyeongSeo Cho, Myungjoo Kang, **YoungJoon Yoo**
+* Soyoung Lee, HyeongSeo Cho, Myungjoo Kang, **YoungJoon Yoo**\*
 * ICCV Workshops 2025 (Workshop on Cultural Continuity of Artists)
 * Code
 
@@ -123,17 +123,17 @@
 * Code
 
 #### [CoT-Segmenter: Enhancing OOD Detection in Dense Road Scenes via Chain-of-Thought Reasoning](https://arxiv.org/abs/2507.03984)
-* Jeonghyo Song, Kimin Yun, DaeUng Jo, Jinyoung Kim, **YoungJoon Yoo**
+* Jeonghyo Song, Kimin Yun, DaeUng Jo, Jinyoung Kim, **YoungJoon Yoo**\*
 * IEEE International Conference on Advanced Visual and Signal-Based Systems (AVSS) 2025
 * Code
 
 #### [Distributional Uncertainty for Out-of-Distribution Detection](https://arxiv.org/abs/2507.18106)
-* JinYoung Kim, DaeUng Jo, Kimin Yun, Jeonghyo Song, **YoungJoon Yoo**
+* JinYoung Kim, DaeUng Jo, Kimin Yun, Jeonghyo Song, **YoungJoon Yoo**\*
 * IEEE International Conference on Advanced Visual and Signal-Based Systems (AVSS) 2025
 * Code
 
 #### [Multi-Agent Visual Reasoning for Out-of-Distribution Detection in Complex Road Environments]()
-* Jeonghyo Song, Kimin Yun, Dae Ung Jo, Jinyoung Kim, **YoungJoon Yoo**
+* Jeonghyo Song, Kimin Yun, Dae Ung Jo, Jinyoung Kim, **YoungJoon Yoo**\*
 * IEEE Access, Vol. 13, 2025
 * Code
 
@@ -143,7 +143,7 @@
 * Code
 
 #### [FastADnet: Fast Anomaly Detection via Core-feature Centered Cluster Reconstruction Network]()
-* Daeyeob Na, **YoungJoon Yoo** (Corresponding Author)
+* Daeyeob Na, **YoungJoon Yoo**\*
 * IEEE Access
 * Code
 ### 2024
@@ -153,7 +153,7 @@
 * Code
 
 #### [Advancing Cross-Domain Generalizability in Face Anti-Spoofing: Insights, Design, and Metrics](https://arxiv.org/abs/2406.12258)
-* Hyojin Kim, Jiyoon Lee, Yonghyun Jeong, Haneol Jang, **YoungJoon Yoo**
+* Hyojin Kim, Jiyoon Lee, Yonghyun Jeong, Haneol Jang, **YoungJoon Yoo**\*
 * IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW) 2024
 * Code
 
@@ -179,17 +179,17 @@
 * Code
 
 #### [EResFD: Rediscovery of the Effectiveness of Standard Convolution for Lightweight Face Detection]()
-* Joonhyun Jeong, Beomyoung Kim, Joonsang Yu, **YoungJoon Yoo** (Corresponding author)
+* Joonhyun Jeong, Beomyoung Kim, Joonsang Yu, **YoungJoon Yoo**\*
 * Winter Conference on Applications of Computer Vision (WACV) 2024
 * Code
   
 #### [GeNAS: Neural Architecture Search with Better Generalization]()
-* Joonhyun Jeong, Joonsang Yu, Geondo Park, Dongyoon Han, **YoungJoon Yoo** (Corresponding author)
+* Joonhyun Jeong, Joonsang Yu, Geondo Park, Dongyoon Han, **YoungJoon Yoo**\*
 * International Joint Conference on Artificial Intelligence (IJCAI-23)
 * [Code](https://github.com/clovaai/GeNAS)
   
 #### [Observations on K-image Expansion of Image-Mixing Augmentation]()
-* Joonhyun Jeong, Sungmin Cha, Jongwon Choi, Sangdoo Yun, Taesup Moon, **YoungJoon Yoo** (Corresponding author)
+* Joonhyun Jeong, Sungmin Cha, Jongwon Choi, Sangdoo Yun, Taesup Moon, **YoungJoon Yoo**\*
 * IEEE Access
 * [Code](https://github.com/yjyoo3312/DCutMix-PyTorch.git)
 
