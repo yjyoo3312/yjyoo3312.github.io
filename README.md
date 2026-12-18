@@ -1,15 +1,5 @@
 ## Publication
 ### 2027
-#### [ADAPT: Adaptive Discrepancy Alignment for Pretraining-Free Test-Time Low-Dose CT Restoration]()
-* Jaehyun Cho, Hyensoo Jang, **YoungJoon Yoo**\*
-* The 41st Annual AAAI Conference on Artificial Intelligence (AAAI) 2027
-* Code
-
-#### [Measured Intervention Value Depends on the Evaluation Setting: Attribution in Discriminative VLM Hallucination Benchmarks]()
-* MinSeong Kang, **YoungJoon Yoo**\*
-* The 41st Annual AAAI Conference on Artificial Intelligence (AAAI) 2027
-* Code
-
 #### [Multiscale Surface Equilibrium Responses for Unified 3D Anomaly Detection]()
 * GiJeong Park, Geonho Kim, **YoungJoon Yoo**\*
 * The Fifteenth International Conference on Learning Representations (ICLR) 2027
@@ -33,6 +23,16 @@
 #### [VerdictGS: Views as Noisy Annotators for Query-Time Open-Vocabulary Gaussian Splatting Segmentation]()
 * JunHak Bae, **YoungJoon Yoo**\*
 * The Fifteenth International Conference on Learning Representations (ICLR) 2027
+* Code
+
+#### [ADAPT: Adaptive Discrepancy Alignment for Pretraining-Free Test-Time Low-Dose CT Restoration]()
+* Jaehyun Cho, Hyensoo Jang, **YoungJoon Yoo**\*
+* The 41st Annual AAAI Conference on Artificial Intelligence (AAAI) 2027
+* Code
+
+#### [Measured Intervention Value Depends on the Evaluation Setting: Attribution in Discriminative VLM Hallucination Benchmarks]()
+* MinSeong Kang, **YoungJoon Yoo**\*
+* The 41st Annual AAAI Conference on Artificial Intelligence (AAAI) 2027
 * Code
 
 ### 2026
