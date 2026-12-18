@@ -10,6 +10,31 @@
 * The 41st Annual AAAI Conference on Artificial Intelligence (AAAI) 2027
 * Code
 
+#### [Multiscale Surface Equilibrium Responses for Unified 3D Anomaly Detection]()
+* GiJeong Park, Geonho Kim, **YoungJoon Yoo**\*
+* The Fifteenth International Conference on Learning Representations (ICLR) 2027
+* Code
+
+#### [Residual Family Augmentation for Detecting Images from High-Fidelity Autoencoders]()
+* GeunWoo Bae, **YoungJoon Yoo**\*
+* The Fifteenth International Conference on Learning Representations (ICLR) 2027
+* Code
+
+#### [Learning Canonical Representations for Rotation-Invariant and Unified 3D Anomaly Detection]()
+* Geonu Lee, Kimin Yun, **YoungJoon Yoo**\*
+* The Fifteenth International Conference on Learning Representations (ICLR) 2027
+* Code
+
+#### [Where Precision Matters: Selection-Regret Learning for Quantized SAM 2]()
+* Jaein Lee, **YoungJoon Yoo**\*
+* The Fifteenth International Conference on Learning Representations (ICLR) 2027
+* Code
+
+#### [VerdictGS: Views as Noisy Annotators for Query-Time Open-Vocabulary Gaussian Splatting Segmentation]()
+* JunHak Bae, **YoungJoon Yoo**\*
+* The Fifteenth International Conference on Learning Representations (ICLR) 2027
+* Code
+
 ### 2026
 #### [Structured Task Reformulation for Code Generation in Large Language Models]()
 * Geonhui Jang, Dongyoon Han, **YoungJoon Yoo**\*
